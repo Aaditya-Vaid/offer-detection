@@ -1,6 +1,6 @@
 # Instructions to run this script
 
-## Clone this repository
+## 1. Clone this repository
 
 1. Open VS Code or any other IDE
 2. Files > Open folder
@@ -13,15 +13,15 @@ git clone https://github.com/Aaditya-Vaid/offer-detection.git
 cd offer-dectection
 ```
 
-## Change environment variables
-
+## 2. Create environment variables
+Create a new file named .env and paste these variables in the file.
 ```bash
 azure_openai_api_key = your-secret-api-key
 azure_endpoint = your-azure-endpoint
 azure_openai_api_version = version-as-written-in-endpoint
 ```
 
-## Create virtual environment and Install dependencies
+## 3. Create virtual environment and Install dependencies
 
 ```bash
 python venv .venv
@@ -29,7 +29,7 @@ python venv .venv
 pip install -r requirements.txt
 ```
 
-## Run the script
+## 4. Run the script
 
 ```bash
 python main.py
