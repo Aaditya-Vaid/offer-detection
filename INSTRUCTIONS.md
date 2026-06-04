@@ -30,7 +30,35 @@ pip install -r requirements.txt
 ```
 
 ## 4. Run the script
+Before running make the following changes.
 
-```bash
-python main.py
-```
+1. Paste your csv file path in ```CSV_FILE_PATH``` variable.
+
+   CSV file must contain atleast ```brand name``` and ```brand url```.
+
+   On line number 26 in ```main.py```
+
+   ```python
+   ...
+   CSV_FILE_PATH = Path(
+       r"paste\your\path\here\your_csv_file.csv" <--- paste your path here
+   )
+   JSON_FILE_PATH = CSV_FILE_PATH.with_suffix(".json")
+   ...
+   ```
+2. Change the model.
+
+   On line number 699 in ```main.py```
+
+   ```python
+   ...
+   agent = OpenAIAgent(
+     model="gpt-4o-mini", <--- change with the model you are using
+     ocrTexts=keep_text_only)
+   offers, tokens_used = agent.run_classification_agent()
+   ...
+   ```
+3. Run the script
+   ```bash
+   python main.py
+   ```
