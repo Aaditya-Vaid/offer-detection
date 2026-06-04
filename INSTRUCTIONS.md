@@ -24,7 +24,7 @@ azure_openai_api_version = version-as-written-in-endpoint
 ## 3. Create virtual environment and Install dependencies
 
 ```bash
-python venv .venv
+python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
